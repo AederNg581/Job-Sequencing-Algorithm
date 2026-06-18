@@ -1,1 +1,4 @@
-THIS IS DATA STRUCTURE ASSIGNMENT on Job Sequencing Algorithm
+### Job Sequencing Algorithm
+
+This is the Data Structure assignment. 
+
